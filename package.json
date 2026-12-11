@@ -41,7 +41,10 @@
       "service": {
         "entry": "service/main.js",
         "runtime": "host",
-        "keepRunning": true
+        "keepRunning": true,
+        "permissions": {
+          "exec": ["bunx"]
+        }
       },
       "origins": ["https://api.github.com"]
     }
